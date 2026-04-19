@@ -37,7 +37,7 @@ Query parameters:
 
 | Param        | Purpose                                                                                         |
 | ------------ | ----------------------------------------------------------------------------------------------- |
-| `offset`     | Skip N items. Default `0`, minimum `0`.                                                         |
+| `offset`     | Skip N items. Default `0`, minimum `0`. Hard-capped by `policy.maxOffset` (default `100000`).   |
 | `limit`      | Return up to N items. Default `10`, clamped to `maxLimit` (default `100`).                      |
 | `fields`     | Projection. Comma-separated dotted paths; see parent wiki for grammar.                          |
 | `filter`     | Filter expression in the toolkit's [filter DSL](https://github.com/uhop/dynamodb-toolkit/wiki/Expressions%3A-Filter-builder). |

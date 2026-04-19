@@ -23,6 +23,7 @@ createKoaAdapter(adapter, {
   policy: {
     defaultLimit: 25,
     maxLimit: 500,
+    maxOffset: 10_000,                 // DoS cap on `?offset=` (since toolkit 3.1.1)
     needTotal: false,
     envelope: {items: 'rows', total: 'count', offset: 'skip', limit: 'take', links: 'links'},
     metaPrefix: '$',
