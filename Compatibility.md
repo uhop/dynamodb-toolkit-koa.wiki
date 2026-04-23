@@ -76,7 +76,7 @@ type PlanetKey = Pick<Planet, 'name'>;
 const adapter = new Adapter<Planet, PlanetKey>({client, table: 'planets', keyFields: ['name']});
 
 const opts: KoaAdapterOptions<Planet> = {
-  keyFromPath: (raw, a) => ({[a.keyFields[0]]: raw}),
+  keyFromPath: (raw, a) => ({[a.keyFields[0].name]: raw}),
   policy: {defaultLimit: 25, maxLimit: 200}
 };
 const mw = createKoaAdapter(adapter, opts);

@@ -63,7 +63,7 @@ createKoaAdapter(adapter, {
 Convert the URL `:key` path segment into a key object. Runs on every keyed route. Default:
 
 ```js
-(raw, adapter) => ({[adapter.keyFields[0]]: raw})
+(raw, adapter) => ({[adapter.keyFields[0].name]: raw})
 ```
 
 Overrides are the idiomatic place for composite keys, type coercion, and key-format validation:
@@ -85,7 +85,7 @@ createKoaAdapter(adapter, {
   keyFromPath: (raw, a) => {
     const n = Number(raw);
     if (!Number.isFinite(n)) throw Object.assign(new Error('Numeric key expected'), {status: 400});
-    return {[a.keyFields[0]]: n};
+    return {[a.keyFields[0].name]: n};
   }
 });
 ```

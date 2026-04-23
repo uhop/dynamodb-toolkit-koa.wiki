@@ -11,7 +11,7 @@ GET /?status=active
 exampleFromContext(query, null, ctx)
      │
      ▼ returns {tenantId: 'acme', status: 'active'}
-Adapter.getAll(opts, example, index)
+Adapter.getList(opts, example, index)
      │
      ▼
 Adapter.prepareListInput(example, index)  ← consumer-supplied hook
