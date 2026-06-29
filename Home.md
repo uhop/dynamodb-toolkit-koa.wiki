@@ -1,7 +1,9 @@
-# dynamodb-toolkit-koa
+# Dashboard
 
-[![NPM version][npm-img]][npm-url]
+[![CI][ci-img]][ci-url] [![NPM version][npm-img]][npm-url]
 
+[ci-img]: https://github.com/uhop/dynamodb-toolkit-koa/actions/workflows/tests.yml/badge.svg
+[ci-url]: https://github.com/uhop/dynamodb-toolkit-koa/actions/workflows/tests.yml
 [npm-img]: https://img.shields.io/npm/v/dynamodb-toolkit-koa.svg
 [npm-url]: https://npmjs.org/package/dynamodb-toolkit-koa
 
